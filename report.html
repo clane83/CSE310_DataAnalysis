@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce Sales Analysis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="report-header">
+        <h1>Ecommerce Sales Analysis</h1>
+        <p>Business summary generated from the Sample Superstore dataset.</p>
+    </header>
+
+    <main class="report-container">
+        <section class="report-section">
+            <h2>Question 1: Which category generates the most sales?</h2>
+            <!-- Question 1 pulls from analysis.py code -->
+            <div class="table-wrapper">
+                <table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Category</th>
+      <th>Sales</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Technology</td>
+      <td>$836,154.03</td>
+    </tr>
+    <tr>
+      <td>Furniture</td>
+      <td>$741,999.80</td>
+    </tr>
+    <tr>
+      <td>Office Supplies</td>
+      <td>$719,047.03</td>
+    </tr>
+  </tbody>
+</table>
+            </div>
+
+            <figure class="chart-card">
+                <img src="charts/category_sales.png" alt="Bar chart showing total sales by product category">
+            </figure>
+
+            <p class="insight">
+                The category with the highest sales is <strong>Technology</strong>.
+            </p>
+        </section>
+
+        <section class="report-section">
+            <h2>Question 2: Which region generates the most profit?</h2>
+            <!-- Question 2 pulls from analysis.py code -->
+            <div class="table-wrapper">
+                <table class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Region</th>
+      <th>Profit</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>West</td>
+      <td>$108,418.45</td>
+    </tr>
+    <tr>
+      <td>East</td>
+      <td>$91,522.78</td>
+    </tr>
+    <tr>
+      <td>South</td>
+      <td>$46,749.43</td>
+    </tr>
+    <tr>
+      <td>Central</td>
+      <td>$39,706.36</td>
+    </tr>
+  </tbody>
+</table>
+            </div>
+
+            <figure class="chart-card">
+                <img src="charts/region_profit.png" alt="Bar chart showing total profit by sales region">
+            </figure>
+
+            <p class="insight">
+                Based on the analysis, the region with the highest total profit is <strong>West</strong>.
+            </p>
+        </section>
+    </main>
+</body>
+
+</html>

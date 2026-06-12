@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce Sales Analysis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="report-header">
+        <h1>Ecommerce Sales Analysis</h1>
+        <p>Business summary generated from the Sample Superstore dataset.</p>
+    </header>
+
+    <main class="report-container">
+        <section class="report-section">
+            <h2>Question 1: Which category generates the most sales?</h2>
+            <!-- Question 1 pulls from analysis.py code -->
+            <div class="table-wrapper">
+                {{ category_sales_table }}
+            </div>
+
+            <figure class="chart-card">
+                <img src="charts/category_sales.png" alt="Bar chart showing total sales by product category">
+            </figure>
+
+            <p class="insight">
+                The category with the highest sales is <strong>{{ top_category }}</strong>.
+            </p>
+        </section>
+
+        <section class="report-section">
+            <h2>Question 2: Which region generates the most profit?</h2>
+            <!-- Question 2 pulls from analysis.py code -->
+            <div class="table-wrapper">
+                {{ region_profit_table }}
+            </div>
+
+            <figure class="chart-card">
+                <img src="charts/region_profit.png" alt="Bar chart showing total profit by sales region">
+            </figure>
+
+            <p class="insight">
+                Based on the analysis, the region with the highest total profit is <strong>{{ top_region }}</strong>.
+            </p>
+        </section>
+    </main>
+</body>
+
+</html>

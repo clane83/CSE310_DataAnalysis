@@ -1,0 +1,160 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F5F8FA;
+    color: #333;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+}
+
+h1,
+h2 {
+    color: #333;
+    margin-top: 0;
+}
+
+h1 {
+    text-align: center;
+    background-color: #1F77B3;
+    color: white;
+    font-size: 2.25rem;
+    margin-bottom: 0.25rem;
+    padding-top: 20px;
+}
+
+h2 {
+    border-bottom: 3px solid #1F77B3;
+    font-size: 1.35rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+}
+
+.report-header {
+    background-color: #1F77B3;
+    color: white;
+    padding: 1.5rem 1rem 2rem;
+    text-align: center;
+}
+
+.report-header p {
+    margin: 0;
+}
+
+.report-container {
+    margin: 0 auto;
+    max-width: 1000px;
+    padding: 2rem 1rem 3rem;
+}
+
+.report-section {
+    background-color: white;
+    border: 1px solid #D9E2EC;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(31, 119, 179, 0.08);
+    margin-bottom: 2rem;
+    padding: 2rem;
+}
+
+.table-wrapper {
+    margin-bottom: 2rem;
+    overflow-x: auto;
+}
+
+img {
+    height: auto;
+    max-width: 100%;
+    width: 760px;
+    display: block;
+    margin: 0 auto;
+}
+
+.chart-card {
+    align-items: center;
+    background-color: #FFFFFF;
+    border: 1px solid #D9E2EC;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    padding: 1rem;
+}
+
+table {
+    border-collapse: collapse;
+    font-size: 0.95rem;
+    margin: 0 auto;
+    min-width: 360px;
+    width: 100%;
+}
+
+th,
+td {
+    border-bottom: 1px solid #D9E2EC;
+    padding: 0.85rem 1rem;
+    text-align: left;
+}
+
+th {
+    background-color: #1F77B3;
+    color: white;
+    font-weight: 700;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #F5F8FA;
+}
+
+tbody tr:hover {
+    background-color: #EAF4FB;
+}
+
+.insight {
+    background-color: #EAF4FB;
+    border-left: 5px solid #1F77B3;
+    margin: 0;
+    padding: 1rem 1.25rem;
+}
+
+.button {
+    background-color: #1F77B3;
+    border-radius: 6px;
+    color: white;
+    display: inline-block;
+    font-weight: 700;
+    margin-top: 1.5rem;
+    padding: 0.8rem 1.2rem;
+    text-decoration: none;
+}
+
+.button:hover {
+    background-color: #155A86;
+}
+
+.start-section {
+    text-align: center;
+}
+
+.start-section .insight {
+    text-align: left;
+}
+
+@media (max-width: 700px) {
+    h1 {
+        font-size: 1.75rem;
+    }
+
+    .report-container {
+        padding: 1rem;
+    }
+
+    .report-section {
+        padding: 1.25rem;
+    }
+
+    .chart-card {
+        padding: 0.5rem;
+    }
+}
